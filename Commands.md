@@ -1,4 +1,4 @@
-Below is a list of the default.
+Below is a list of the default commands.
 
 * **menu** - Open the menu.
 * **ban** - Ban a player. (requires the **b** flag)
