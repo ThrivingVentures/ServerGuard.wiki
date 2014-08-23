@@ -1,0 +1,36 @@
+Below is a list of the default.
+
+* **menu** - Open the menu.
+* **ban** - Ban a player. (requires the **b** flag)
+* **kick** - Kick a player. (requires **9** immunity)
+* **rank** - Set a players rank. (requires the **a** flag)
+* **bring** - Bring a player. (requires **9** immunity)
+* **send** - Send a player. (requires **9** immunity)
+* **goto** - Go to a player. (requires **9** immunity)
+* **map** - Change the map. (requires **9** immunity)
+* **a** - Talk to admins.
+* **cleardecals** - Clear decals for everyone. (requires **9** immunity)
+* **rcon** - Run a command on the server. (requires the **a** flag)
+* **god** - Toggle godmode on a player. (requires **9** immunity)
+* **armor** - Set a players armor. (requires **9** immunity)
+* **hp** - Set a players health. (requires **9** immunity)
+* **respawn** - Respawns a player. (requires **9** immunity)
+* **ammo** - Give a player infinite ammo. (requires **9** immunity)
+* **slap** - Slap a player. (requires **9** immunity)
+* **npctarget** - Toggle npcs to target a player. (requires **9** immunity)
+* **slay** - Slay a player. (requires **9** immunity)
+* **giveweapon** - Give a weapon to a player. (requires **9** immunity)
+* **ragdoll** - Ragdoll a player. (requires **9** immunity)
+* **ignite** - Ignite a player. (requires **9** immunity)
+* **extinguish** - Extinguish a player. (requires **9** immunity)
+* **mute** - Mute or Unmute a player. (requires **9** immunity)
+* **invisible** - Toggle a player's invisibility. (requires **9** immunity)
+* **freeze** - Freeze or unfreeze a player. (requires **9** immunity)
+* **stripweapons** - Remove all weapons from a player. (requires **9** immunity)
+* **announce** - Announce something. (requires **9** immunity)
+* **help** - Ask admins for help.
+* **report** - Report something to the admins.
+* **spectate** - Start spectating someone. (requires **9** immunity)
+* **noclip** - Toggle noclip mode. (requires **9** immunity)
+* **playsong** - Play a song in the music player. (requires **9** immunity)
+* **maprestart** - Restart the current map. (requires **9** immunity)
