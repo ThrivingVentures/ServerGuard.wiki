@@ -7,6 +7,10 @@
   - [Getting your Founder Rank](#getstarted-founder)
   - [Accessing the Menu](#getstarted-menu)
   - [Using the Menu](#getstarted-using)
+* [Using Commands](#commands)
+  - [Graphical Interface](#commands-interface)
+  - [Chat Commands](#commands-chat)
+  - [Silent Commands](#commands-silent)
 
 <a name="intro" />
 # Introduction
@@ -35,7 +39,7 @@ Now let's get started. Once you have your copy downloaded, place it somewhere th
 
 With that serverguard folder sitting nice and tidy on your desktop - or wherever you've extracted it - you should be ready to throw it onto your server to get it up and running. Navigate to your server's addons directory (which should be somewhere like C:\Server\garrysmod\addons) and simply drop the serverguard folder into the addons folder. Give your server a full restart if you haven't already and you should be good to go!
 
-![Your addons folder.](http://gmodserverguard.com/assets/images/userguide/addons.png)  
+![Your addons folder.](http://gmodserverguard.com/assets/images/userguide/addons.png)<br />
 _What your server's addons folder should look similar to after installation._
 
 <a name="getstarted" />
@@ -48,14 +52,14 @@ We're assuming that you're the one that's getting the Founder rank - the rank th
 
 When you've joined the server and are ready to receive your rank, type in the command `serverguard_setowner <name>`. This will find a player with the name that you've specified (in this case, specify your name), and give them the Founder rank. If everything goes well, you'll see a prompt in chat saying that your rank has been set to Founder.
 
-![Setting a founder rank.](http://gmodserverguard.com/assets/images/userguide/founder.png)  
+![Setting a founder rank.](http://gmodserverguard.com/assets/images/userguide/founder.png)<br />
 _Setting a player's rank to Founder._
 
 <a name="getstarted-menu" />
 ### Accessing the Menu
-Oh boy, look at that shiny new Founder rank you're wearing. Lookin' good! I bet you're thinking, "Now it's time to get my ban on!" Not quite, but you're almost there my fine friend. You need to open up the menu and find out where the heck the ban button is! How do you open the menu, you ask? Well, there are two ways. You can use the chat, or you can bind a key for quicker access. To open the menu using the chat, simply type `!menu` and the ServerGuard menu should pop up in the center of your screen. If you'd like to have a key to open the menu, open up your console by pressing ~, and type `bind b +serverguard_menu` into the text box and smack your enter key. Not too hard though, you could potentially break your keyboard. You are now able to press and hold B on your keyboard to bring up the menu. If you don't like having to hold B and you'd rather have a different key, just replace the b in the command shown above with a key of your choice.
+Oh boy, look at that shiny new Founder rank you're wearing. Lookin' good! I bet you're thinking, "Now it's time to get my ban on!" Not quite, but you're almost there my fine friend. You need to open up the menu and find out where the heck the ban button is! How do you open the menu, you ask? Well, there are two ways. You can use the chat, or you can bind a key for quicker access. To open the menu using the chat, simply type `!menu` and the ServerGuard menu should pop up in the center of your screen. If you'd like to have a key to open the menu, open up your console by pressing ~, and type `bind b +serverguard_menu` into the text box and smack your enter key. Not too hard though, you could potentially break your keyboard. You are now able to press and hold B on your keyboard to bring up the menu. If you don't like having to hold B and you'd rather have a different key, just replace the `b` in the command shown above with a key of your choice.
 
-![Opening the menu.](http://gmodserverguard.com/assets/images/userguide/firstmenu.png)  
+![Opening the menu.](http://gmodserverguard.com/assets/images/userguide/first-menu.png)<br /> 
 _Opening the ServerGuard menu for the first time._
 
 <a name="getstarted-using" />
@@ -65,3 +69,27 @@ The menu is fairly simple to get around, everything is separated into categories
 You can scroll through the various categories by using the scroll bar, or your mouse's scroll wheel if it has one. Clicking on an icon will bring up that category's contents. Some categories may not have their content displayed as soon as you open up the category, you may need to manually refresh it. This is due to the fact that there may be too much data to have stored at once, so ServerGuard sends over any data that it needs when it's needed, such as the ban list, news articles, etc.
 
 When you hover your mouse over some things like an entry in a list, you may have a tooltip show up that will tell you some quick information that may be useful to what you're trying to achieve. Right clicking certain things may also bring up a menu where you can interact with the item you've selected.
+
+<a name="commands" />
+# Using Commands
+In ServerGuard, there are two different ways of using commands to administrate your server. The first way is through the graphical interface by opening the menu, viewing the player list tab, and doing the respective actions there. You can also use the chat to administrate your server as well. Using the chat can be quicker than navigating through the menus, but it all comes down to your personal preference on which way you want to execute commands. If you don't know what kind of commands you can execute, you can consult the in-game list by clicking on the `Command list` category in the menu. If you need a quick reference, you can visit the [Commands](https://github.com/alexgrist/ServerGuard/wiki/Commands) page on this wiki as well.
+
+<a name="commands-interface" />
+### Graphical Interface
+If you like looking at an eye-pleasing interface to do your administration, then we've got you covered. Hit the bound key for opening the menu that was mentioned earlier, and scroll through the categories on the left-hand side of the window until you see a category that is labelled `Manage players`. This category lists all the players that are currently connected to the server, and some information about them - such as their name, rank, Steam ID, etc. If you click on the row that contains the player you wish to administrate, a list of options should pop up. These options are the various things that you can do to the player. Clicking on the option will run the command and you'll be able to see the feedback in the chat.
+
+![Using the menu for administrating a player.](http://gmodserverguard.com/assets/images/userguide/user-interface.png)<br />
+_Using the graphical interface for administrating a player._
+
+<a name="commands-chat" />
+### Chat Commands
+If you're all about the old style of administration, then you're in luck! All of the commands available in ServerGuard are able to be ran via the graphical interface, or using the standard chat commands! To do this, simply type the name of the command prefixed with an exclamation mark. So if you wanted to open the menu, you would open up the chat and type in `!menu`. Commands that accept arguments can also be used in the chat. For example, the `ban` command. If you wanted to ban a person with the name Bot01 for an hour with the reason "You're not a human!", you would simply type in the command, the name of the player, the length of the ban in minutes, and then the reason: `!ban bot 60 You're not a human!`.
+
+Notice that we didn't even type in the whole name of the player? ServerGuard tries to match a player with the most similar name to the one you typed. If there is a duplication, i.e: you specifying the name "bot" and there are two players on the server with the names "Bot01" and "Bot02", ServerGuard will notify you that there was more than one player found with that name. In this case, try making your search term more specific. Like typing "bot01" instead of just "bot" as the name. When the command successfully executes on the player that you specified, there will be a message in the chat that is visible to everyone saying that you've done so and so to that player.
+
+![Using the chat for adminisrating a player.](http://gmodserverguard.com/assets/images/userguide/chat-feedback.png)<br />
+_The feedback message saying that someone has banned a player._
+
+<a name="commands-silent" />
+### Silent Commands
+Sometimes you need to execute a command without having the feedback message show up in the chat for everyone to see. We're not going to ask why, but it's there if you need to. Please note that you are unable to execute a command silently through the graphical interface; you have to use the chat. To execute a command silently, change the prefix that you insert for commands to an at symbol (`@`). For example, if you want to slap that pesky bot silently, you would type in `@slap bot`, instead of typing `!slap bot`. It's important to also note that your commands will still show up in the console and/or the logs. Silent commands aren't made to completely hide the fact you ran a command, only removing the feedback message in the chat.
