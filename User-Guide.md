@@ -16,7 +16,7 @@
 # Introduction
 So you've heard about some administration modification for Garry's Mod from a friend and you decided to purchase it and try it yourself. You've been through the checkout process and have successfully purchased ServerGuard - but what now?
 
-Obviously you want to get ServerGuard up and running as soon as possible without any kind of hassle. Since you're migrating to a completely new administration modification that you may have been using before, you'll have to learn how to utilize it as well. If the sound of having to learn things all over again sounds daunting or annoying - don't fret! We've made sure that ServerGuard is as simple and easy-to-use as can be, without sacrificing the fact that it's powerful at the same time. This guide will cover a variety of subjects regarding ServerGuard. From installation to configuration, and to useful tips.
+Obviously you want to get ServerGuard up and running as soon as possible without any kind of hassle. Since you're migrating to a completely new administration modification that you may not have been using before, you'll have to learn how to utilize it as well. If the sound of having to learn things all over again sounds daunting or annoying - don't fret! We've made sure that ServerGuard is as simple and easy-to-use as can be, without sacrificing the fact that it's powerful at the same time. This guide will cover a variety of subjects regarding ServerGuard. From installation to configuration, and to useful tips.
 
 If you're a power user of sorts, then you might have to skip some pieces of the guide to get to the useful content you'd need. You can skip to sections by clicking the links in the table of contents in the page above.
 
