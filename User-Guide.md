@@ -72,7 +72,7 @@ When you hover your mouse over some things like an entry in a list, you may have
 
 <a name="commands" />
 # Using Commands
-In ServerGuard, there are two different ways of using commands to administrate your server. The first way is through the graphical interface by opening the menu, viewing the player list tab, and doing the respective actions there. You can also use the chat to administrate your server as well. Using the chat can be quicker than navigating through the menus, but it all comes down to your personal preference on which way you want to execute commands. If you don't know what kind of commands you can execute, you can consult the in-game list by clicking on the `Command list` category in the menu. If you need a quick reference, you can visit the [Commands](https://github.com/alexgrist/ServerGuard/wiki/Commands) page on this wiki as well.
+In ServerGuard, there are two different ways of using commands to administrate your server. The first way is through the graphical interface by opening the menu, viewing the player list tab, and doing the respective actions there. You can also use the chat to administrate your server as well. Using the chat can be quicker than navigating through the menus, but it all comes down to your personal preference on which way you want to execute commands. If you don't know what kind of commands you can execute, you can consult the in-game list by clicking on the `Command list` category in the menu.
 
 <a name="commands-interface" />
 ### Graphical Interface
