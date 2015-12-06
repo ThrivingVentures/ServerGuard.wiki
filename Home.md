@@ -2,4 +2,3 @@ Welcome to the ServerGuard wiki!
 
 ## Table of Contents
 * [User Guide](User-Guide)
-* [Commands](Commands)
