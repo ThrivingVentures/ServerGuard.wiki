@@ -64,7 +64,7 @@ _Opening the ServerGuard menu for the first time._
 
 <a name="getstarted-using" />
 ### Using the Menu
-The menu is fairly simple to get around, everything is separated into categories on the left-hand side of the menu, and the content for each category is shown on the right. Pressing the ServerGuard logo in the lower-right hand corner will close the menu. However if you've bound a key to opening the menu, letting go of the key you've bound it to will also close the menu.
+The menu is fairly simple to get around, everything is separated into categories on the left-hand side of the menu, and the content for each category is shown on the right. Pressing the x in the top-right hand corner will close the menu. However if you've bound a key to opening the menu, letting go of the key you've bound it to will also close the menu.
 
 You can scroll through the various categories by using the scroll bar, or your mouse's scroll wheel if it has one. Clicking on an icon will bring up that category's contents. Some categories may not have their content displayed as soon as you open up the category, you may need to manually refresh it. This is due to the fact that there may be too much data to have stored at once, so ServerGuard sends over any data that it needs when it's needed, such as the ban list, news articles, etc.
 
