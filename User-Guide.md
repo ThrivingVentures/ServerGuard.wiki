@@ -39,7 +39,7 @@ With that serverguard folder sitting nice and tidy on your desktop - or wherever
 _What your server's addons folder should look similar to after installation._
 
 ## MySQL
-# TMYSQL4 IS NO LONGER SUPPORTED!
+**TMYSQL4 IS NO LONGER SUPPORTED!**
 
 Server guard currently supports the mysqloo module. To enable MySQL on your server you will first need to enter your database details, this can be done by following the steps below.
 
