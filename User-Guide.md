@@ -12,7 +12,6 @@
   - [Chat Commands](#commands-chat)
   - [Silent Commands](#commands-silent)
 
-<a name="intro" />
 ## Introduction
 
 So you've heard about some administration modification for Garry's Mod from a friend and you decided to purchase it and try it yourself. You've been through the checkout process and have successfully purchased ServerGuard - but what now?
