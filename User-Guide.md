@@ -1,4 +1,3 @@
-  
 ## Table of Contents
 * [Introduction](#intro)  
 * [Obtaining your Copy](#obtain)  
