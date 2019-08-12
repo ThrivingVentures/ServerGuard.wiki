@@ -39,17 +39,17 @@ With that serverguard folder sitting nice and tidy on your desktop - or wherever
 _What your server's addons folder should look similar to after installation._
 
 ## MySQL
-Server guard currently supports both mysqloo and tmysql4, however tmysql4 is depricated and so mysqloo should be used instead unless you cannot use it, then you can use tmysql4. To enable MySQL on your server you will first need to enter your database details, this can be done by following the steps below.
+Server guard currently supports the mysqloo module. To enable MySQL on your server you will first need to enter your database details, this can be done by following the steps below.
 
 1. Copy the file called "mysql.example.cfg" from the serverguard addon folder in to your garrysmod/addons, then rename it to "serverguard_mysql.cfg"
 2. Change the 0 after "enabled" to a 1
 3. Change the example_user, example_pass, example_db and example.com to your database's username, password, database name and host
 4. Change example_socket to the port used on your database
-5. Finally change "sqlite" to the module you are using, either "tmysql4" (not recommended) or "mysqloo"
+5. Finally change "sqlite" to "mysqloo"
 
 After this you need to change one more value:
 1. Go to addons/serverguard/lua/modules/sv_mysql.lua
-2. Change the "sqlite" in `Module = "sqlite"` on line 16 to either "mysqloo" or "tmysql4" depending on your module.
+2. Change the "sqlite" in `Module = "sqlite"` on line 16 to "mysqloo".
 
 ## Getting Started
 Now that you've installed ServerGuard onto your server, you're wanting to dive right into banning people, right? Except... Wait a second, I have no idea how to open the menu or even ban people! Hold on, I'm not even the owner of the server - how do I fix this? Now, now. Hold your horses, we're going to set everything up for you to get to the banning ASAP.
