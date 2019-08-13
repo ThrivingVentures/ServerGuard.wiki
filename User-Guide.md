@@ -43,7 +43,7 @@ _What your server's addons folder should look similar to after installation._
 
 Server guard currently supports the mysqloo module. To enable MySQL on your server you will first need to enter your database details, this can be done by following the steps below.
 
-1. Copy the file called "mysql.example.cfg" from the serverguard addon folder in to your garrysmod/addons, then rename it to "serverguard_mysql.cfg"
+1. Openthe file called "serverguard_mysql.cfg" that should be in your addons folder
 2. Change the 0 after "enabled" to a 1
 3. Change the example_user, example_pass, example_db and example.com to your database's username, password, database name and host
 4. Change example_socket to the port used on your database
